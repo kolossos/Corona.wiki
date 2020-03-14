@@ -3,6 +3,10 @@ Collection of web-links:
 
 * Genomic epidemiology of novel coronavirus: https://nextstrain.org/ncov
 * Dashboard: https://www.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6
+* Interesting article: https://medium.com/@tomaspueyo/coronavirus-act-today-or-people-will-die-f4d3d9cd99ca
+
+
+== German language== 
 * Dashboard Germany: http://interaktiv.morgenpost.de/corona-virus-karte-infektionen-deutschland-weltweit/
 
 * Corona-Update (Podcast in German language) https://www.ndr.de/nachrichten/info/podcast4684.html
