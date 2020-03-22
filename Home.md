@@ -5,10 +5,13 @@ Collection of web-links:
 * Dashboard: https://www.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6
 * Interesting article: https://medium.com/@tomaspueyo/coronavirus-act-today-or-people-will-die-f4d3d9cd99ca
 
-
 ##  German language 
 * Dashboard Germany: http://interaktiv.morgenpost.de/corona-virus-karte-infektionen-deutschland-weltweit/
 
 * Corona-Update (Podcast in German language) https://www.ndr.de/nachrichten/info/podcast4684.html
 
 * "Handbuch der betrieblicher Pandemieplanung": https://www.bbk.bund.de/SharedDocs/Downloads/BBK/DE/Downloads/GesBevS/Handbuch-Betriebl_Pandemieplanung_2_Auflage.html
+
+## 3D printed parts
+* https://www.youtube.com/watch?v=pP7z3iw76GA Prusa shield 
+* https://www.youtube.com/watch?v=rqCGNkYpd3U COVID-19 mask
