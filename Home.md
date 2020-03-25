@@ -15,3 +15,4 @@ Collection of web-links:
 ## 3D printed parts
 * https://www.youtube.com/watch?v=pP7z3iw76GA Prusa shield 
 * https://www.youtube.com/watch?v=rqCGNkYpd3U COVID-19 mask
+* https://www.youtube.com/watch?v=n57u1NvXBgw Low-Cost Open Source Ventilator-ish Device (NSFW)
