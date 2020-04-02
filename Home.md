@@ -5,6 +5,7 @@ Collection of web-links:
 * Dashboard: https://www.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6
 * Interesting article: https://medium.com/@tomaspueyo/coronavirus-act-today-or-people-will-die-f4d3d9cd99ca
 * log-log-animation: https://aatishb.com/covidtrends/ 
+* Epidemic Calculator: http://gabgoh.github.io/COVID/index.html
 
 ##  German language 
 * Dashboard Germany: http://interaktiv.morgenpost.de/corona-virus-karte-infektionen-deutschland-weltweit/
