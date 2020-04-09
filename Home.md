@@ -9,7 +9,7 @@ Collection of web-links:
 
 ##  German language 
 * Dashboard Germany: http://interaktiv.morgenpost.de/corona-virus-karte-infektionen-deutschland-weltweit/
-
+* Krankenhauskapazitätskarte: https://interaktiv.morgenpost.de/corona-deutschland-intensiv-betten-monitor-krankenhaus-auslastung/
 * Corona-Update (Podcast in German language) https://www.ndr.de/nachrichten/info/podcast4684.html
 
 * "Handbuch der betrieblicher Pandemieplanung": https://www.bbk.bund.de/SharedDocs/Downloads/BBK/DE/Downloads/GesBevS/Handbuch-Betriebl_Pandemieplanung_2_Auflage.html
