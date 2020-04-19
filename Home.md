@@ -6,6 +6,7 @@ Collection of web-links:
 * Interesting article: https://medium.com/@tomaspueyo/coronavirus-act-today-or-people-will-die-f4d3d9cd99ca
 * log-log-animation: https://aatishb.com/covidtrends/ 
 * Epidemic Calculator: http://gabgoh.github.io/COVID/index.html
+* Dashboard with testing numbers: https://ncov2019.live/
 
 ##  German language 
 * Dashboard Germany: http://interaktiv.morgenpost.de/corona-virus-karte-infektionen-deutschland-weltweit/
