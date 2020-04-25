@@ -7,6 +7,7 @@ Collection of web-links:
 * log-log-animation: https://aatishb.com/covidtrends/ 
 * Epidemic Calculator: http://gabgoh.github.io/COVID/index.html
 * Dashboard with testing numbers: https://ncov2019.live/
+* Europa mortality: https://euromomo.eu/graphs-and-maps/
 
 ##  German language 
 * Dashboard Germany: http://interaktiv.morgenpost.de/corona-virus-karte-infektionen-deutschland-weltweit/
