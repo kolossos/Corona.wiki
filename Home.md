@@ -14,6 +14,7 @@ Collection of web-links:
 * Krankenhauskapazitätskarte: https://interaktiv.morgenpost.de/corona-deutschland-intensiv-betten-monitor-krankenhaus-auslastung/
 * Corona-Update (Podcast in German language) https://www.ndr.de/nachrichten/info/podcast4684.html
 * Risklayer: http://www.risklayer-explorer.com/event/100/detail
+* Pavel Mayers Risklayer: https://pavelmayer.de/covid/risks/
 
 * "Handbuch der betrieblicher Pandemieplanung": https://www.bbk.bund.de/SharedDocs/Downloads/BBK/DE/Downloads/GesBevS/Handbuch-Betriebl_Pandemieplanung_2_Auflage.html
 
