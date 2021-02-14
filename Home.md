@@ -18,6 +18,8 @@ Collection of web-links:
 
 * "Handbuch der betrieblicher Pandemieplanung": https://www.bbk.bund.de/SharedDocs/Downloads/BBK/DE/Downloads/GesBevS/Handbuch-Betriebl_Pandemieplanung_2_Auflage.html
 
+* Impf-Dashboard https://impfdashboard.de/
+
 ## 3D printed parts
 * https://www.youtube.com/watch?v=pP7z3iw76GA Prusa shield 
 * https://www.youtube.com/watch?v=rqCGNkYpd3U COVID-19 mask
