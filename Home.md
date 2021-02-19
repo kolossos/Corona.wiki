@@ -20,6 +20,8 @@ Collection of web-links:
 
 * Impf-Dashboard https://impfdashboard.de/
 
+* Impfdashboard incl. Mutationen für Sachsen: https://danielgerber.eu/corona-dashboard-fuer-sachsen/
+
 ## 3D printed parts
 * https://www.youtube.com/watch?v=pP7z3iw76GA Prusa shield 
 * https://www.youtube.com/watch?v=rqCGNkYpd3U COVID-19 mask
