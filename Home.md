@@ -1,7 +1,13 @@
 Welcome to the Corona wiki!
 Collection of web-links:
 
+Genome analytic:
+* https://insidecorona.net
 * Genomic epidemiology of novel coronavirus: https://nextstrain.org/ncov
+* Analytic tool: https://clades.nextstrain.org
+* DNA sequence (Original virus): https://www.ncbi.nlm.nih.gov/nuccore/NC_045512
+* Spike structure: https://www.rcsb.org/structure/6VYB
+
 * Dashboard: https://www.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6
 * Interesting article: https://medium.com/@tomaspueyo/coronavirus-act-today-or-people-will-die-f4d3d9cd99ca
 * log-log-animation: https://aatishb.com/covidtrends/ 
