@@ -2,7 +2,7 @@ Welcome to the Corona wiki!
 Collection of web-links:
 
 Genome analytic:
-* https://insidecorona.net
+* https://insidecorona.net Presentation at RC3 https://media.ccc.de/v/rc3-2021-haecksen-496-the-coronavirus-st
 * Genomic epidemiology of novel coronavirus: https://nextstrain.org/ncov
 * Analytic tool: https://clades.nextstrain.org
 * DNA sequence (Original virus): https://www.ncbi.nlm.nih.gov/nuccore/NC_045512
